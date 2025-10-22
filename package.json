@@ -1,0 +1,15 @@
+{
+  "name": "simple-rag",
+  "version": "1.0.0",
+  "description": "A RAG system using langchain to retrieve & generate answers from PDF.",
+  "main": "index.js",
+  "author": "Mateusz Jablonowski",
+  "dependencies": {
+    "@langchain/ollama": "^0.2.3",
+    "@langchain/openai": "^0.2.7",
+    "@pinecone-database/pinecone": "^3.0.1",
+    "dotenv": "^16.4.5",
+    "langchain": "^0.2.17",
+    "pdf-parse": "^1.1.1"
+  }
+}
